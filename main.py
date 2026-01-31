@@ -1,6 +1,5 @@
 
 import numpy as np
-import itertools
 import matplotlib.pyplot as plt
 width, height = 800, 800    
 xmin = float(input("Enter xmin (left bound, e.g., -2.0): "))
